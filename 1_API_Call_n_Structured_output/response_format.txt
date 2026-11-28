@@ -1,0 +1,39 @@
+Response:
+
+sdk_http_response=HttpResponse(headers=<dict len=12>)
+candidates=[Candidate(
+  content=Content(
+    parts=[
+      Part(
+        text='{"definition":"Generative AI refers to probabilistic machine learning models that learn underlying data distributions from massive training sets to synthesize new, contextually coherent artifacts such as text, code, or images rather than simply classifying or predicting labels on existing data.","example":"Using an LLM-powered assistant to automatically generate boilerplate API routes, unit tests, and documentation from an existing database schema.","limitation":"Non-determinism and hallucination, where the model can generate syntactically correct code that is semantically invalid, insecure, or introduces subtle logic bugs without execution-level verification."}',
+        thought_signature=b'\x12\xde\x13\n\xdb\x13\x01i\x14}\x13\xc5\xda-\xf45\xbc}O\x17U\xcci\xd5\x87\xa5E\xa6D\x89\xd4\xb4B\xe5\xe1A\xae6\x03\xfc\xbc\xe3<O\xb9\xc9\xca|\xb7\xec\xf2\xed\x85\x93\x92\xf18\xba\xb4B\x13\n~\r\x81w\xf4\xa0\x06\xc0dT\xef\xa9wQ\xce3\xf1\xed%\x1f\x94\xb4@\x88\xcdI\x83\x057\xad\x03"V\x00~...'
+      ),
+    ],
+    role='model'
+  ),
+  finish_reason=<FinishReason.STOP: 'STOP'>,
+  index=0
+)]
+create_time=None
+model_version='gemini-3.8-flash'
+prompt_feedback=None
+response_id='tOy3aru1GPGtjuMPucOJ4Ag'
+usage_metadata=GenerateContentResponseUsageMetadata(
+  candidates_token_count=118,
+  prompt_token_count=15,
+  prompt_tokens_details=[
+    ModalityTokenCount(
+      modality=<MediaModality.TEXT: 'TEXT'>,
+      token_count=15
+    ),
+  ],
+  thoughts_token_count=516,
+  total_token_count=649
+)
+model_status=None
+automatic_function_calling_history=[]
+parsed=GenAIExplanation(
+    definition='Generative AI refers to probabilistic machine learning models that learn underlying data distributions from massive training sets to synthesize new, contextually coherent artifacts such as text, code, or images rather than simply classifying or predicting labels on existing data.',
+    example='Using an LLM-powered assistant to automatically generate boilerplate API routes, unit tests, and documentation from an existing database schema.',
+    limitation='Non-determinism and hallucination, where the model can generate syntactically correct code that is semantically invalid, insecure, or introduces subtle logic bugs without execution-level verification.'
+)
