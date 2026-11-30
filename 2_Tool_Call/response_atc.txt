@@ -1,0 +1,48 @@
+Tool called: multiply(248, 0.17)
+Tool called: add(42.16, 12)
+
+Assistant:
+sdk_http_response=HttpResponse(
+  headers=<dict len=12>
+) candidates=[Candidate(
+  content=Content(
+    parts=[
+      Part(
+        text="""To find 17 percent of 248 and then add 12, the arithmetic is as follows:
+
+1. Calculate 17% of 248:
+   $$248 \times 0.17 = 42.16$$
+
+2. Add 12 to the result:
+   $$42.16 + 12 = 54.16$$
+
+**Final Answer:**
+54.16""",
+        thought_signature=b'\x12`\n^\x01i\x14}\x13\xbf;\xaez\x87F#\x16\xb2\x01\x0f\x88\xb1G>l#\xf8\xb5\r\x90\x9e\xf5GX\xe5\xf9B\x0f\xc3\xd2\xa7\x11\xbd\xd5\x95\xad\xb0\x14\xc1\x9c\x01\x86\x0f\xb8"i\t\xcaV\x8f\x1b\xb7\x88/\xc7\x98\xb2\xe3\xc1jv\xcc\xaeJ\xed\xf1K\xf8\xbex\xba\xd3k5\xd4\x95\xa2"\x89\'W\xe2$\xe5n]\xa4\x11'
+      ),
+    ],
+    role='model'
+  ),
+  finish_reason=<FinishReason.STOP: 'STOP'>,
+  index=0
+)] create_time=None model_version='gemini-3.5-flash-lite' prompt_feedback=None response_id='ctu_apf-Hv-jqfkP5_f02QQ' usage_metadata=GenerateContentResponseUsageMetadata(
+  candidates_token_count=101,
+  prompt_token_count=226,
+  prompt_tokens_details=[
+    ModalityTokenCount(
+      modality=<MediaModality.TEXT: 'TEXT'>,
+      token_count=226
+    ),
+  ],
+  total_token_count=327
+) model_status=None automatic_function_calling_history=None parsed=None
+To find 17 percent of 248 and then add 12, the arithmetic is as follows:
+
+1. Calculate 17% of 248:
+   $$248 \times 0.17 = 42.16$$
+
+2. Add 12 to the result:
+   $$42.16 + 12 = 54.16$$
+
+**Final Answer:**
+54.16
